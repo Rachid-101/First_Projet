@@ -1,0 +1,32 @@
+import random
+
+dct = {
+    'r':'🪨',
+    'p':'📜',
+    's':'🪚'
+}
+choices = ('r', 'p', 's')
+     
+    
+while True:
+    computer_choice = random.choice(choices) # Moved inside the loop
+    human_choice = input('Rock, paper, or scissors? (r/p/s): ').lower()
+    
+    if human_choice in choices:
+        print(f'You chose {dct[human_choice]}')
+        print(f'Computer chose {dct[computer_choice]}') # Added space
+        
+        if human_choice == computer_choice:
+            print('Tie')
+        elif ((human_choice == 'r' and computer_choice == 's') or 
+              (human_choice == 'p' and computer_choice == 'r') or 
+              (human_choice == 's' and computer_choice == 'p')):
+            print('You win')
+        else:
+            print('You lose')
+    else:
+        print('Invalid choice!') # Corrected typo from "chose" to "choice"
+
+    continuite = input('Continue? (y/n): ').lower()
+    if continuite != 'y':
+        break

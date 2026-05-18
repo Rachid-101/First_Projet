@@ -1,0 +1,15 @@
+import random 
+
+reel_guess = random.randint(1, 100)
+while True:
+    try:
+        guess = int(input('Guess the number betweeen 1 and 100: '))
+        if guess > reel_guess :
+            print('Too High!')
+        elif guess < reel_guess :
+            print('Too Low!')
+        else :
+            print('Congratulations! You guessed the number.')
+            break
+    except ValueError:
+        print('Please enter a valid number')

@@ -1,0 +1,13 @@
+import random
+
+while True:
+   reponse = input("Roll the dice ? (y/n): ").lower()
+   if reponse == 'y':
+      num1 = random.randint(1, 6)
+      num2 = random.randint(1, 6)
+      print(f"({num1}, {num2})")
+   elif reponse == 'n':
+      print ("Thanks for playing !")
+      break
+   else :
+      print("Invalid choice!")
