@@ -46,13 +46,13 @@ class Calculator:
     def run(self):
         print("=== Calculator ===")
         while True:
-            print("\n1. Add  2. Subtract  3. Multiply  4. Divide  5. Show_Historique  6. Clear_Historique  7. Quit")
+            print("\n1. Add  2. Subtract  3. Multiply  4. Divide  5. Power  6. Show_Historique  7. Clear_Historique  8. Quit")
             choix = input("Choix: ")
-            if choix == "7":
+            if choix == "8":
                 break
-            elif choix == "5":
-                self.show_historique()
             elif choix == "6":
+                self.show_historique()
+            elif choix == "7":
                 self.clear_historique()
             if choix == "1":
                 a = float(input("Nombre 1: "))
@@ -70,6 +70,9 @@ class Calculator:
                 a = float(input("Nombre 1: "))
                 b = float(input("Nombre 2: "))
                 print("Résultat:", self.divide(a, b))
-                
+            elif choix == "5":
+                a = float(input("Nombre 1: "))
+                b = float(input("Nombre 2: "))
+                print("Résultat:", self.power(a, b))
 calc = Calculator()
 calc.run()
